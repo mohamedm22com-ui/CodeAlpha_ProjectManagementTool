@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProjectHub &middot; sign in</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="auth-body">
+  <main class="auth-card">
+    <h1 class="logo">Project<span>Hub</span></h1>
+    <p class="muted">Collaborative boards for small teams.</p>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="login" type="button">Log in</button>
+      <button class="tab" data-tab="register" type="button">Create account</button>
+    </div>
+
+    <form id="login-form" class="stack">
+      <label>Email <input type="email" name="email" required autocomplete="email"></label>
+      <label>Password <input type="password" name="password" required autocomplete="current-password"></label>
+      <button class="btn" type="submit">Log in</button>
+    </form>
+
+    <form id="register-form" class="stack hidden">
+      <label>Name <input type="text" name="name" required autocomplete="name"></label>
+      <label>Email <input type="email" name="email" required autocomplete="email"></label>
+      <label>Password <input type="password" name="password" required minlength="8" autocomplete="new-password"></label>
+      <button class="btn" type="submit">Create account</button>
+    </form>
+
+    <p id="auth-error" class="error" role="alert"></p>
+  </main>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
